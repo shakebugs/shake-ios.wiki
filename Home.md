@@ -66,7 +66,7 @@ Select _Product > Run_ in the menu bar. This first run will automatically add yo
 
 &nbsp;
 # Requirements
-- iOS 10.0+
+- iOS 11.0+
 
 &nbsp;
 # More
